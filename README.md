@@ -36,14 +36,6 @@ engenharia de software e inteligência artificial.
 - Modelagem UML
 - Integração com banco de dados via JDBC
 
-## 📂 Projetos
 
-### VitaCare
-
-Sistema de gestão de saúde e bem-estar desenvolvido com
-Java, JavaFX, JDBC, SQL Server e Gradle, utilizando
-arquitetura em camadas.
-
----
 
 💻 Em constante aprendizado e evolução na área de tecnologia.
